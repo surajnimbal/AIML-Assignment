@@ -1,0 +1,39 @@
+20/03/2026
+
+Text Challenges : Collect 20 messy sentences and identify slang, emojis, typos; explain preprocessing needed.
+
+Messy Sentences with Issues :
+
+1. "Heyyy brooo!!! what's up?? 😎🔥" → Slang, repeated letters, emojis
+2. "I cant beleive this happend lol" → Typos, slang
+3. "gonna go 2 the mall brb" → Slang, numeric word
+4. "This movie is littt 🔥🔥" → Slang, repeated letters, emojis
+5. "omg!!! that was sooo funny 😂😂" → Slang, repeated letters, emojis
+6. "Plz send me the doc asap!!" → Abbreviations
+7. "I luv this song soooo much ❤️" → Slang, repeated letters, emoji
+8. "Wht r u doing rn?" → Abbreviations, typos
+9. "That food was yummyyy!!! 😋" → Repeated letters, emoji
+10. "idk what to do 😭" → Slang, emoji
+11. "u gotta try this place!!!" → Slang
+12. "Ths is nt gud" → Typos
+13. "LOL that was crazyyy 🤣" → Slang, repeated letters, emoji
+14. "Meet me @ 5pm" → Special symbol
+15. "Cant waitttt for the party 🎉" → Repeated letters, emoji
+16. "bruh this is insaneee 😳" → Slang, repeated letters, emoji
+17. "Gud mrng hv a nice day" → Abbreviations, typos
+18. "Why dis happen???" → Slang, grammar issue
+19. "I am soooo tireddd 😴" → Repeated letters, emoji
+20. "Txt me whn u reach" → Abbreviations, typos
+
+
+Preprocessing Needed
+
+1. Convert text to lowercase.
+2. Remove or replace emojis.
+3. Correct spelling mistakes.
+4. Convert slang to proper words (u → you, idk → I don’t know)
+5. Remove repeated characters (soooo → so)
+6. Remove special symbols (@, numbers used as words)
+7. Tokenization (split into words)
+8. Remove stopwords (is, the, etc.)
+9. Apply stemming or lemmatization.

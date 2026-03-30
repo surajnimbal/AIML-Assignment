@@ -1,0 +1,18 @@
+12/03/2026
+
+Decision Tree on Paper : Draw a decision tree predicting whether you should play outside.
+
+                 
+                 Is it raining?
+                  /        \
+               Yes          No
+               /             \
+          Don't Play     Is it too hot?
+                          /       \
+                       Yes         No
+                       /            \
+                 Don't Play     Is it too cold?
+                                  /        \
+                               Yes          No
+                               /             \
+                         Don't Play        Play

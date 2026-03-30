@@ -1,0 +1,27 @@
+03/03/2026
+
+Build Your First Dataset : Create a dataset (e.g., study hours vs marks), identify features & labels, predict relationship.
+
+1. Dataset :
+
+Study_Hours,Marks
+1,40
+2,45
+3,50
+4,55
+5,65
+6,70
+7,75
+8,80
+9,85
+10,90
+
+2. Identify features and labels :
+
+Feature (Input) → Study_Hours.
+Label (Output) → Marks.
+
+3. Predict relationship :
+
+As study hours increase, marks also increase, this shows a positive linear relationship.
+If a student studies more hours, they are likely to score higher marks.

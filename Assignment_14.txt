@@ -1,0 +1,26 @@
+10/03/2026
+
+Spam Classifier Thinking : Design a spam detection system: features, data needed, possible mistakes.
+
+A spam detection system is a Machine Learning model that classifies messages or emails as Spam or Not Spam (Ham) based on patterns in the data.
+
+1. Features :
+
+    Presence of keywords like “free”, “win”, “offer”.
+    Number of links or URLs in the message.
+    Sender email address (trusted or unknown).
+    Message length and structure.
+    Use of capital letters, symbols, or unusual formatting.
+
+2. Data Needed :
+
+To train the model, we need a dataset of messages labeled as:
+    Spam (unwanted messages)
+    Ham (normal messages)
+
+3. Possible Mistakes :
+
+    False Positive: A normal message marked as spam.
+    False Negative: A spam message not detected.
+    The model may fail to detect new or unseen spam patterns.
+    Some normal messages may contain spam like words, causing confusion.

@@ -1,0 +1,33 @@
+09/02/2026
+
+AI Around Me : List 10 real-life AI applications you use daily and explain how ML might work behind each in 1–2 lines.
+
+1.Google Maps
+Uses ML to analyze traffic data and predict the fastest route based on past and real-time conditions.
+
+2.YouTube
+Recommends videos using ML models that learn from your watch history, likes, and search patterns.
+
+3.Grammarly
+Uses NLP models to detect grammar mistakes and suggest better sentence structures.
+
+4.Amazon
+Recommends products using ML by analyzing your browsing, purchase history, and similar user behavior.
+
+5.Netflix
+Uses ML algorithms to suggest movies/shows based on your viewing habits and ratings.
+
+6.Spotify
+Creates personalized playlists using ML models that learn your music preferences and listening patterns.
+
+7.Google Assistant
+Uses speech recognition and NLP models to understand voice commands and respond intelligently.
+
+8.Duolingo
+Adapts lessons using ML based on your strengths, mistakes, and learning speed.
+
+9.Pinterest
+Uses ML to recommend images and ideas based on your interests and searches.
+
+10.Zomato
+Uses ML to recommend restaurants and dishes based on your past orders, ratings, and preferences.

@@ -1,0 +1,33 @@
+02/03/2026
+
+ML Idea Generator : Suggest ML problems in college, healthcare, shopping and describe input → output.
+
+College : 
+
+1. Student Performance Prediction
+Input → Attendance, study hours, past marks
+Output → Predicted grade (A/B/C)
+
+2. Placement Prediction
+Input → Skills, GPA, projects
+Output → Chances of getting placed (High/Low)
+
+Healthcare :
+
+1. Disease Prediction
+Input → Symptoms, age, medical history
+Output → Possible disease
+
+2. Hospital Readmission
+Input → Patient records, treatment history
+Output → Risk of readmission
+
+Shopping :
+
+1. Product Recommendation
+Input → User search, purchase history
+Output → Suggested products
+
+2. Price Prediction
+Input → Product demand, category, past prices
+Output → Estimated price

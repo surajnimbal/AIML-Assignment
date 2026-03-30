@@ -1,0 +1,33 @@
+19/03/2026
+
+Mini Project Proposal : Submit a 1-page proposal with problem, dataset, algorithm, expected output.
+
+
+Smart Irrigation System Using Decision Tree
+
+1. Problem Statement
+    Efficient water usage is a major challenge in agriculture. Overwatering or underwatering crops can reduce yield and waste resources. This project aims to develop a smart irrigation decision system that predicts whether crops need watering based on environmental and soil conditions. The model will output Irrigate or Do Not Irrigate.
+
+2. Dataset
+    The dataset will include agriculture related features, collected manually or from simple sensor readings. Key attributes include:
+
+    a. Soil Moisture (Low, Medium, High)
+    b. Temperature (Low, Moderate, High)
+    c. Humidity (Low, High)
+    d. Weather Forecast (Rain/No Rain)
+
+    Target variable:
+        Irrigation (Yes/No)
+    
+    The dataset will contain around 20–40 records for demonstration.
+
+3. Algorithm
+    The project will use the Decision Tree algorithm, a supervised learning method for classification. The algorithm will split the dataset based on the most important factors (e.g., soil moisture or weather forecast) using criteria like Information Gain. This will create a tree structure that leads to a clear irrigation decision.
+
+4. Expected Output
+    The expected outputs include:
+
+    a. A trained decision tree model for irrigation decisions
+    b. A visual tree representation
+    c. Decision rules such as “If soil moisture is low and no rain is expected → Irrigate”
+    d. Predictions for new environmental inputs
